@@ -3,4 +3,4 @@ waitress>=3.0.2,<4
 pillow==13.0.0
 pillow-heif>=1.9.0,<2
 openpyxl==3.1.5
-reportlab==5.1.2
+reportlab==5.1.3
